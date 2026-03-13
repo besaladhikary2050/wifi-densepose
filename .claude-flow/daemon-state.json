@@ -1,50 +1,50 @@
 {
   "running": true,
-  "startedAt": "2026-01-13T18:06:18.421Z",
+  "startedAt": "2026-03-09T15:26:00.921Z",
   "workers": {
     "map": {
-      "runCount": 8,
-      "successCount": 8,
+      "runCount": 49,
+      "successCount": 49,
       "failureCount": 0,
-      "averageDurationMs": 1.25,
-      "lastRun": "2026-01-13T18:21:18.435Z",
-      "nextRun": "2026-01-13T18:21:18.428Z",
+      "averageDurationMs": 1.2857142857142858,
+      "lastRun": "2026-02-28T16:13:19.194Z",
+      "nextRun": "2026-03-09T15:56:00.928Z",
       "isRunning": false
     },
     "audit": {
-      "runCount": 5,
+      "runCount": 45,
       "successCount": 0,
-      "failureCount": 5,
+      "failureCount": 45,
       "averageDurationMs": 0,
-      "lastRun": "2026-01-13T18:13:18.424Z",
-      "nextRun": "2026-01-13T18:23:18.425Z",
+      "lastRun": "2026-03-09T15:43:00.933Z",
+      "nextRun": "2026-03-09T15:38:00.914Z",
       "isRunning": false
     },
     "optimize": {
-      "runCount": 4,
+      "runCount": 34,
       "successCount": 0,
-      "failureCount": 4,
+      "failureCount": 34,
       "averageDurationMs": 0,
-      "lastRun": "2026-01-13T18:15:18.424Z",
-      "nextRun": "2026-01-13T18:30:18.424Z",
+      "lastRun": "2026-02-28T16:23:19.387Z",
+      "nextRun": "2026-03-09T15:45:00.915Z",
       "isRunning": false
     },
     "consolidate": {
-      "runCount": 3,
-      "successCount": 3,
+      "runCount": 23,
+      "successCount": 23,
       "failureCount": 0,
-      "averageDurationMs": 0.6666666666666666,
-      "lastRun": "2026-01-13T18:13:18.428Z",
-      "nextRun": "2026-01-13T18:42:18.422Z",
+      "averageDurationMs": 0.6521739130434783,
+      "lastRun": "2026-02-28T16:05:19.091Z",
+      "nextRun": "2026-03-09T16:02:00.918Z",
       "isRunning": false
     },
     "testgaps": {
-      "runCount": 3,
+      "runCount": 27,
       "successCount": 0,
-      "failureCount": 3,
+      "failureCount": 27,
       "averageDurationMs": 0,
-      "lastRun": "2026-01-13T18:19:18.457Z",
-      "nextRun": "2026-01-13T18:39:18.457Z",
+      "lastRun": "2026-02-28T16:08:19.369Z",
+      "nextRun": "2026-03-09T15:54:00.920Z",
       "isRunning": false
     },
     "predict": {
@@ -64,8 +64,8 @@
   },
   "config": {
     "autoStart": false,
-    "logDir": "/home/user/wifi-densepose/.claude-flow/logs",
-    "stateFile": "/home/user/wifi-densepose/.claude-flow/daemon-state.json",
+    "logDir": "/Users/cohen/GitHub/ruvnet/RuView/.claude-flow/logs",
+    "stateFile": "/Users/cohen/GitHub/ruvnet/RuView/.claude-flow/daemon-state.json",
     "maxConcurrent": 2,
     "workerTimeoutMs": 300000,
     "resourceThresholds": {
@@ -131,5 +131,5 @@
       }
     ]
   },
-  "savedAt": "2026-01-13T18:21:18.435Z"
+  "savedAt": "2026-03-09T15:43:00.933Z"
 }
